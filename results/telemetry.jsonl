@@ -1,0 +1,5 @@
+{"problem_id": "xxz-j2-gap-001", "verdict": "survivor", "reason": "decisiveness 5.49 >= 2.0", "metrics": {"decisiveness": 5.4891866279488895, "gradient_vs_L": -0.015170714852149431, "effect": 0.17610342150647015, "noise": 0.03208187905468859}}
+{"problem_id": "xxz-j2-tiny-002", "verdict": "dead", "reason": "no_signal: decisiveness 0.02 < 0.5", "metrics": {"decisiveness": 0.01843254322609493, "gradient_vs_L": -3.152437854647691e-05, "effect": 0.0005913506224498969, "noise": 0.03208187905468859}}
+{"problem_id": "xxz-bad-setup-003", "verdict": "dead", "reason": "setup_error: bethe_delta1 failed: E/N=-1.806179 vs -0.443147", "metrics": {}}
+{"problem_id": "xxz-j2-deferred-004", "verdict": "deferred", "reason": "signal visible (decisiveness 0.93) but below kill threshold 2.0 — worth a larger launch (gradient -0.0017/site)", "metrics": {"decisiveness": 0.9251142094281746, "gradient_vs_L": -0.0017145540439901237, "effect": 0.029679402178648544, "noise": 0.03208187905468859}}
+{"problem_id": "xxz-j2-gap-001-dup", "verdict": "dead", "reason": "duplicate_fingerprint", "metrics": {}}
