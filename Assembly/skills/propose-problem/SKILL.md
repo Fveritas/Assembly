@@ -21,7 +21,7 @@ Worth = demand × cost drop. The chain of justification must end **outside** the
 Five fields; the first three are structure (pass/fail), the last two are price (recorded once, never re-argued):
 
 1. **Statement** — frozen; a stranger could restate it identically.
-2. **Checker** — a program that judges a claimed solution from the result alone.
+2. **Checker** — a program that judges a claimed solution from the result alone, never from how it was produced.
 3. **Progress score** — a number that ranks partial attempts.
 4. **Value** — the need-trace plus one judgment on the declared scale (2 = solid funded project, 5 = era-defining).
 5. **Difficulty** — one estimate against nearest neighbors ("harder than solved X, easier than open Y").
